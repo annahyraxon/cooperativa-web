@@ -1,0 +1,446 @@
+/* ===========================
+   PRESENTACIÓN
+=========================== */
+
+.presentacion-tarjetas{
+    width: 90%;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.presentacion-tarjetas h2{
+    display: inline-block;
+    font-size: 2.5rem;
+    color: white;
+    background: rgb(26,67,12);
+    margin-bottom: 50px;
+    padding: 10px 100px;
+}
+
+.tarjetas-info{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.info{
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info img{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.info h3{
+    color: rgb(18, 15, 97);
+    font-size: 1.2rem;
+}
+
+
+/* ===========================
+   TARJETA DÉBITO
+=========================== */
+
+.debito{
+    width: 90%;
+    margin: 90px auto;
+    text-align: center;
+}
+
+.debito>h2{
+    display: inline-block;
+    text-align: center;
+    font-size: 2.5rem;
+    color: white;
+    background-color: rgb(38, 122, 10);
+    margin-bottom: 50px;
+    padding: 10px 50px;
+}
+
+.debito-contenido{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.debito .texto{
+    margin-top: -100px;
+}
+
+.debito .imagen,
+.debito .texto{
+    flex: 1;
+}
+
+.debito .imagen img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.debito .texto h2{
+    width: 100%;
+    text-align: right;
+    color: rgb(38, 122, 10);
+    font-size: 3.5rem;
+}
+
+.debito .texto h3{
+    display: inline-block;
+    font-size: 2rem;
+    color: white;
+    background-color: rgb(38, 122, 10);
+    font-size: 1.8rem;
+    padding: 8px 18px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.debito .texto{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.debito .texto p{
+    font-size: 1.1rem;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+
+/* ===========================
+   BENEFICIOS
+=========================== */
+
+.beneficios,
+.beneficios-credito,
+.condiciones,
+.requisitos{
+    width: 90%;
+    margin: 90px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.lista,
+.imagen{
+    flex: 1;
+}
+
+.lista h2{
+    color: rgb(26,67,12);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.lista ul{
+    padding-left: 25px;
+}
+
+.lista li{
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.imagen{
+    position: relative;
+}
+
+.imagen img{
+    width: 100%;
+}
+
+.imagen h2{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    font-size: 3rem;
+    background: none;
+    padding: 0;
+}
+
+
+/* ===========================
+   TARJETA CRÉDITO
+=========================== */
+
+.credito{
+    width: 90%;
+    margin: 90px auto;
+    text-align: center;
+}
+
+.credito>h2{
+    display: inline-block;
+    text-align: center;
+    font-size: 2.5rem;
+    color: white;
+    background-color: rgb(20, 18, 121);
+    margin-bottom: 50px;
+    padding: 10px 50px;
+}
+
+.credito-contenido{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.credito .texto,
+.credito .imagen{
+    flex: 1;
+}
+
+.credito .imagen img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.credito .texto h2{
+    color: rgb(26,67,12);
+    font-size: 2.2rem;
+}
+
+.credito .texto{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.credito .texto h2{
+    color: rgb(20, 18, 121);
+    font-size: 3.5rem;
+}
+
+.credito .texto h3{
+    display: inline-block;
+    font-size: 2rem;
+    color: white;
+    background-color: rgb(20, 18, 121);
+    font-size: 1.8rem;
+    padding: 8px 18px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.credito .texto p{
+    font-size: 1.1rem;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* ===========================
+   CONDICIONES
+=========================== */
+
+/* CONDICIONES TARJETA DE CRÉDITO */
+
+.condiciones .texto{
+    flex: 1;
+}
+
+.condiciones .texto ul{
+    padding-left: 25px;
+}
+
+.condiciones .texto li{
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Imagen final */
+
+.final-tarjetas{
+    display: flex;
+    justify-content: center;
+    margin: 80px 0;
+}
+
+.final-tarjetas img{
+    width: 300px;
+    height: auto;
+}
+
+/* =========================
+   📲 TABLETS (max 1024px)
+   ========================= */
+@media (max-width: 1024px) {
+
+    /* PRESENTACIÓN */
+    .presentacion-tarjetas {
+        width: 95%;
+    }
+
+    .presentacion-tarjetas h2 {
+        font-size: 2rem;
+        padding: 10px 60px;
+    }
+
+    .info {
+        width: 240px;
+    }
+
+    /* DÉBITO */
+    .debito,
+    .credito {
+        width: 95%;
+    }
+
+    .debito>h2,
+    .credito>h2 {
+        font-size: 2rem;
+        padding: 10px 40px;
+    }
+
+    .debito-contenido,
+    .credito-contenido {
+        gap: 30px;
+    }
+
+    .debito .texto h2,
+    .credito .texto h2 {
+        font-size: 2.5rem;
+    }
+
+    /* BENEFICIOS / LISTAS */
+    .beneficios,
+    .beneficios-credito,
+    .condiciones,
+    .requisitos {
+        width: 95%;
+        gap: 30px;
+    }
+
+    .lista h2 {
+        font-size: 1.7rem;
+    }
+
+    .lista li {
+        font-size: 1rem;
+    }
+
+    /* IMÁGENES */
+    .imagen h2 {
+        font-size: 2.2rem;
+    }
+
+    .final-tarjetas img {
+        width: 250px;
+    }
+}
+
+
+/* =========================
+   📱 CELULARES (max 768px)
+   ========================= */
+@media (max-width: 768px) {
+
+    /* PRESENTACIÓN */
+    .presentacion-tarjetas {
+        width: 95%;
+    }
+
+    .presentacion-tarjetas h2 {
+        font-size: 1.5rem;
+        padding: 8px 20px;
+    }
+
+    .tarjetas-info {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .info {
+        width: 100%;
+    }
+
+    /* DÉBITO */
+    .debito>h2,
+    .credito>h2 {
+        font-size: 1.4rem;
+        padding: 8px 20px;
+    }
+
+    .debito-contenido,
+    .credito-contenido {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .debito .texto,
+    .credito .texto {
+        align-items: center;
+        margin-top: 0;
+    }
+
+    .debito .texto h2,
+    .credito .texto h2 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .debito .texto p,
+    .credito .texto p {
+        font-size: 1rem;
+        text-align: justify;
+    }
+
+    .debito .texto h3,
+    .credito .texto h3 {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    /* BENEFICIOS / LISTAS */
+    .beneficios,
+    .beneficios-credito,
+    .condiciones,
+    .requisitos {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .lista ul {
+        padding-left: 0;
+        list-style-position: inside;
+    }
+
+    .lista h2 {
+        font-size: 1.5rem;
+    }
+
+    .lista li {
+        font-size: 1rem;
+    }
+
+    /* IMÁGENES */
+    .imagen h2 {
+        font-size: 1.8rem;
+    }
+
+    .final-tarjetas {
+        margin: 50px 0;
+    }
+
+    .final-tarjetas img {
+        width: 200px;
+    }
+}

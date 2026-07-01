@@ -1,0 +1,397 @@
+.banner-nosotros{
+    position: relative;
+    width: 100%;
+}
+
+.banner-nosotros img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.texto-banner{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.texto-banner h1{
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+.texto-banner p{
+    font-size: 1.3rem;
+}
+
+/* SOBRE NOSOTROS */
+
+.sobre-nosotros{
+    width: 85%;
+    margin: 70px auto;
+    text-align: center;
+
+}
+
+.sobre-nosotros h2{
+    font-size: 2.5rem;
+    color: rgb(26,67,12);
+    margin-bottom: 25px;
+
+}
+
+.sobre-nosotros p{
+
+    font-size: 1.2rem;
+    line-height: 1.8;
+
+}
+
+
+/* NUESTRA HISTORIA */
+
+.historia{
+
+    width: 85%;
+    margin: 80px auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+
+}
+
+.historia-texto{
+
+    flex: 1;
+
+}
+
+.historia-texto h2{
+
+    color: rgb(26,67,12);
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+
+}
+
+.historia-texto p{
+
+    line-height: 1.8;
+    text-align: justify;
+
+}
+
+.historia-img{
+
+    flex: 1;
+    text-align: center;
+
+}
+
+.historia-img img{
+
+    width: 100%;
+    max-width: 500px;
+
+}
+
+
+/* FUNDADOR */
+
+.fundador{
+
+    width: 85%;
+    margin: 80px auto;
+
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+}
+
+.fundador-img{
+
+    flex:1;
+    text-align:center;
+
+}
+
+.fundador-img img{
+
+    width:100%;
+    max-width:500px;
+}
+
+.fundador-texto{
+
+    flex:1;
+
+}
+
+.fundador-texto h2{
+
+    color: rgb(26,67,12);
+    font-size:2.5rem;
+    margin-bottom:25px;
+
+}
+
+.fundador-texto p{
+
+    line-height:1.8;
+    text-align:justify;
+
+}
+
+
+/* MISION VISION */
+
+.nosotros{
+
+    width:85%;
+    margin:90px auto;
+
+}
+
+.nosotros h2{
+
+    text-align:center;
+    font-size:2.5rem;
+    color:rgb(26,67,12);
+    margin-bottom:40px;
+
+}
+
+.contenedor-nosotros{
+
+    display:flex;
+    gap:30px;
+
+}
+
+.card-nosotros{
+
+    flex:1;
+    background:#f7f7f7;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+.card-nosotros h3{
+
+    background:rgb(26,67,12);
+    color:white;
+    padding:18px;
+    text-align:center;
+
+}
+
+.card-nosotros p{
+
+    padding:25px;
+    text-align:justify;
+    line-height:1.8;
+
+}
+
+
+/* SISTEMA MICOOPE */
+
+.sistema-micoope{
+
+    width:85%;
+    margin:90px auto;
+    text-align:center;
+
+}
+
+.sistema-micoope h2{
+
+    color:rgb(26,67,12);
+    font-size:2.5rem;
+    margin-bottom:25px;
+
+}
+
+.sistema-micoope p{
+
+    width:90%;
+    margin:auto;
+    line-height:1.8;
+    font-size:1.15rem;
+    margin-bottom:50px;
+
+}
+
+.galeria-micoope{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.galeria-micoope img{
+    width: 300px;
+    height: auto;
+}
+
+/* =========================
+   📲 TABLETS (max 1024px)
+   ========================= */
+@media (max-width: 1024px) {
+
+    /* BANNER */
+    .banner-nosotros img {
+        height: 350px;
+    }
+
+    .texto-banner h1 {
+        font-size: 2.8rem;
+    }
+
+    .texto-banner p {
+        font-size: 1.1rem;
+    }
+
+    /* SOBRE NOSOTROS */
+    .sobre-nosotros {
+        width: 90%;
+    }
+
+    .sobre-nosotros h2 {
+        font-size: 2.2rem;
+    }
+
+    /* HISTORIA */
+    .historia,
+    .fundador {
+        width: 90%;
+        gap: 30px;
+    }
+
+    .historia-texto h2,
+    .fundador-texto h2 {
+        font-size: 2.2rem;
+    }
+
+    /* MISION VISION */
+    .nosotros {
+        width: 90%;
+    }
+
+    .contenedor-nosotros {
+        gap: 20px;
+    }
+
+    /* SISTEMA */
+    .sistema-micoope {
+        width: 90%;
+    }
+
+    .sistema-micoope h2 {
+        font-size: 2.2rem;
+    }
+
+    .sistema-micoope p {
+        font-size: 1.05rem;
+    }
+}
+
+
+/* =========================
+   📱 CELULARES (max 768px)
+   ========================= */
+@media (max-width: 768px) {
+
+    /* BANNER */
+    .banner-nosotros img {
+        height: 250px;
+    }
+
+    .texto-banner h1 {
+        font-size: 1.8rem;
+    }
+
+    .texto-banner p {
+        font-size: 0.95rem;
+    }
+
+    /* SOBRE NOSOTROS */
+    .sobre-nosotros {
+        width: 95%;
+    }
+
+    .sobre-nosotros h2 {
+        font-size: 1.8rem;
+    }
+
+    .sobre-nosotros p {
+        font-size: 1rem;
+    }
+
+    /* HISTORIA */
+    .historia {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        width: 95%;
+    }
+
+    .historia-texto p {
+        text-align: justify;
+    }
+
+    /* FUNDADOR */
+    .fundador {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        width: 95%;
+    }
+
+    .fundador-texto p {
+        text-align: justify;
+    }
+
+    /* MISION VISION */
+    .nosotros {
+        width: 95%;
+    }
+
+    .nosotros h2 {
+        font-size: 1.8rem;
+    }
+
+    .contenedor-nosotros {
+        flex-direction: column;
+    }
+
+    .card-nosotros p {
+        font-size: 1rem;
+    }
+
+    /* SISTEMA MICOOPE */
+    .sistema-micoope {
+        width: 95%;
+    }
+
+    .sistema-micoope h2 {
+        font-size: 1.8rem;
+    }
+
+    .sistema-micoope p {
+        font-size: 1rem;
+        width: 100%;
+    }
+
+    .galeria-micoope img {
+        width: 220px;
+    }
+}

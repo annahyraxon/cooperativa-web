@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+/* navegacion */
+.barra_nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    height: 13vh;
+    position: relative;
+    top: 0;
+    background-color: white;
+    border-bottom: 1px solid black;
+} 
+
+.nav-con{
+    display: flex;
+    justify-content: center;
+}
+.lgimg{
+    display: flex;
+    height: 12vh;
+    border-radius: 10%;
+    margin-left: 20px;
+}
+.listado_nav{
+    display: flex;
+    margin-right: 0;
+    list-style: none;
+    gap: 5px;
+}
+.plb{
+    font-size: 32px;
+    padding-left: 20px;
+    padding-right: 20px;
+    transition: 1s ease;
+    border-right: 2px solid black;
+}
+
+.plb:last-of-type{
+    border-right: none;
+}
+
+.listado_nav, .plb, .refe{
+    color: rgb(26, 67, 12);
+    text-decoration: none;
+}
+
+/* Barra superior */
+.barra-superior{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgb(26, 67, 12);
+    color: white;
+}
+
+.micoope img{
+    height: 50px;
+    width: auto;
+    margin-left: 50px;
+}
+
+.parrafo{
+    flex: 1;
+    text-align: center;
+}
+
+.parrafo p{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.logo img{
+    height: 85px;
+    width: auto;
+    margin-right: 50px;
+}
+
+/* =========================
+   📲 TABLETS (768px - 1024px)
+   ========================= */
+@media (max-width: 1024px) {
+
+    .barra_nav {
+        gap: 20px;
+        height: auto;
+        padding: 10px 0;
+        flex-wrap: wrap;
+    }
+
+    .lgimg {
+        height: 10vh;
+        margin-left: 10px;
+    }
+
+    .listado_nav {
+        gap: 3px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .plb {
+        font-size: 24px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .barra-superior {
+        padding: 15px 20px;
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .micoope img,
+    .logo img {
+        margin: 0;
+    }
+
+    .parrafo p {
+        font-size: 1rem;
+    }
+}
+
+
+/* =========================
+   📱 CELULARES (max 768px)
+   ========================= */
+@media (max-width: 768px) {
+
+    .barra_nav {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .lgimg {
+        height: 8vh;
+        margin-left: 0;
+    }
+
+    .listado_nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .plb {
+        font-size: 20px;
+        border-right: none;
+        border-bottom: 1px solid black;
+        padding: 10px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .plb:last-of-type {
+        border-bottom: none;
+    }
+
+    .barra-superior {
+        flex-direction: column;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .parrafo p {
+        font-size: 0.95rem;
+    }
+
+    .micoope img,
+    .logo img {
+        height: 60px;
+    }
+}

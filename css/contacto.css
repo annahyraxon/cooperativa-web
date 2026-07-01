@@ -1,0 +1,210 @@
+/* CONTACTO */
+
+.contacto{
+    width: 90%;
+    margin: 80px auto;
+}
+
+.contenido-contacto{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.contacto-izquierda,
+.contacto-derecha{
+    flex: 1;
+    text-align: center;
+}
+
+.contacto-izquierda h2{
+    color: rgb(26,67,12);;
+    font-size: 2.2rem;
+    border-radius: 10px;
+    margin-bottom: 35px;
+}
+
+.contacto-izquierda img{
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+}
+
+.contacto-derecha img{
+    width: 90%;
+    max-width: 450px;
+    height: auto;
+}
+
+
+/* REDES SOCIALES */
+
+.redes-sociales{
+    width: 90%;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.redes-sociales h3{
+    display: inline-block;
+    background-color: rgb(26,67,12);;
+    color: white;
+    padding: 10px 20px;
+    font-size: 2rem;
+    margin-bottom: 35px;
+}
+
+.redes{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.redes img{
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.redes img:hover{
+    transform: scale(1.15);
+}
+
+
+/* PBX */
+
+.pbx-contacto{
+    width: 90%;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.pbx-contacto h3{
+    display: inline-block;
+    background-color: rgb(26,67,12);;
+    color: white;
+    padding: 10px 20px;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.pbx-contacto h2{
+    color: rgb(26,67,12);
+    font-size: 2.3rem;
+    margin: 10px 0;
+}
+
+/* =========================
+   📲 TABLETS (max 1024px)
+   ========================= */
+@media (max-width: 1024px) {
+
+    .contacto {
+        width: 95%;
+        margin: 60px auto;
+    }
+
+    .contenido-contacto {
+        gap: 30px;
+    }
+
+    .contacto-izquierda h2 {
+        font-size: 2rem;
+    }
+
+    .contacto-izquierda img,
+    .contacto-derecha img {
+        width: 100%;
+    }
+
+    .redes-sociales {
+        width: 95%;
+        margin: 60px auto;
+    }
+
+    .redes-sociales h3 {
+        font-size: 1.7rem;
+    }
+
+    .redes img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .pbx-contacto {
+        width: 95%;
+        margin: 60px auto;
+    }
+
+    .pbx-contacto h3 {
+        font-size: 1.7rem;
+    }
+
+    .pbx-contacto h2 {
+        font-size: 2rem;
+    }
+}
+
+
+/* =========================
+   📱 CELULARES (max 768px)
+   ========================= */
+@media (max-width: 768px) {
+
+    .contacto {
+        width: 95%;
+        margin: 40px auto;
+    }
+
+    .contenido-contacto {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .contacto-izquierda h2 {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+
+    .contacto-izquierda img,
+    .contacto-derecha img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .redes-sociales {
+        margin: 40px auto;
+    }
+
+    .redes-sociales h3 {
+        font-size: 1.4rem;
+        padding: 8px 15px;
+    }
+
+    .redes {
+        gap: 20px;
+    }
+
+    .redes img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .pbx-contacto {
+        margin: 40px auto;
+    }
+
+    .pbx-contacto h3 {
+        font-size: 1.4rem;
+        padding: 8px 15px;
+    }
+
+    .pbx-contacto h2 {
+        font-size: 1.7rem;
+    }
+}
